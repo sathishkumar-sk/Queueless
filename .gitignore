@@ -1,0 +1,86 @@
+# ===========================
+# Node / Backend
+# ===========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Logs
+logs/
+*.log
+*.log.*
+log.txt
+
+# Environment files (VERY IMPORTANT)
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Build / dist files
+dist/
+build/
+tmp/
+temp/
+.cache/
+
+# Socket temp files
+*.sock
+*.pid
+
+# PM2 files
+.pm2/
+
+# Uploads / temp data (if exists)
+uploads/
+public/uploads/
+storage/
+tmp/
+
+# MongoDB local data (if any)
+data/
+dump/
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# ===========================
+# React Frontend (Vite/CRA)
+# ===========================
+# Dependency directory
+frontend/node_modules/
+client/node_modules/
+
+# Build output
+frontend/dist/
+frontend/build/
+client/dist/
+client/build/
+
+# Environment files
+frontend/.env
+client/.env
+
+# Cache
+frontend/.vite/
+client/.vite/
+
+# Local dev files
+*.local
+
+# ===========================
+# Git
+# ===========================
+# Ignore git-merge backups
+*.orig
+
